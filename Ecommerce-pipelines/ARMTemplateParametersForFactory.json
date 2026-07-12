@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "Ecommerce-pipelines"
+		},
+		"AzureDataLakeStorageConnection_accountKey": {
+			"value": ""
+		},
+		"AzureDatabricksConnnector_accessToken": {
+			"value": ""
+		},
+		"AzureSynapseAnalytics_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorageConnection_properties_typeProperties_url": {
+			"value": "https://azurecentralizeddata.dfs.core.windows.net/"
+		},
+		"AzureSynapseAnalytics_properties_typeProperties_server": {
+			"value": "azuresynapsevalidation-ondemand.sql.azuresynapse.net"
+		},
+		"AzureSynapseAnalytics_properties_typeProperties_database": {
+			"value": "GoldLayerDW"
+		},
+		"AzureSynapseAnalytics_properties_typeProperties_userName": {
+			"value": "sqladminuser"
+		}
+	}
+}
