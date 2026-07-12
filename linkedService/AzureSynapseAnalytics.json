@@ -1,0 +1,17 @@
+{
+	"name": "AzureSynapseAnalytics",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDW",
+		"typeProperties": {
+			"server": "azuresynapsevalidation-ondemand.sql.azuresynapse.net",
+			"database": "GoldLayerDW",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "sqladminuser",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDc5NzE4MTU1LURDQUUtNDMyQy1CQTk3LTYyMEI5OTlGNjM5RF9mNWM4OTNiMC1lNmZiLTRmNmYtYjFiOC1iZTlmM2U4N2MwZTciDQp9"
+		}
+	}
+}

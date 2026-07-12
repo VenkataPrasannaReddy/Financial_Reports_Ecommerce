@@ -1,0 +1,15 @@
+{
+	"name": "Ecommerce-pipelines",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9775b686-3ebd-4be4-9c7e-18b5ddc95c25",
+		"tenantId": "a884666e-e307-4e80-8cbc-6527f95973a7"
+	}
+}
